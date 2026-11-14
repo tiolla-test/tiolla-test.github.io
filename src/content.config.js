@@ -9,6 +9,7 @@ const cases = defineCollection({
     group: z.string().optional(),
     format: z.enum(['md', 'html']).optional(),
     cover: z.string().optional(),
+    share: z.string().optional(), // картинка превью ссылки; без неё берётся cover
     stops: z.array(z.number()).optional(),
     live: z.array(z.enum(['rack', 'form', 'ai'])).optional(),
     schema: z.enum(['fic', 'mango', 'qm']).optional(),

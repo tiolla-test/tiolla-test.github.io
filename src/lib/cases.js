@@ -71,7 +71,8 @@ export async function getCases() {
   for (const [i, c] of list.entries()) {
     c.n = i + 1;
     c.images = await caseImages(c.slug);
-    c.coverMeta = c.cover ? IMAGES[`/src/content/cases/${c.slug}/${c.cover}`] : null;
+    const shareImg = c.share || c.cover;  // превью ссылки может отличаться от обложки на главной
+    c.coverMeta = shareImg ? IMAGES[`/src/content/cases/${c.slug}/${shareImg}`] : null;
     c.titles = {};
     for (const lang of ['ru', 'en']) {
       const e = c.entries[lang] || c.entries.ru;
