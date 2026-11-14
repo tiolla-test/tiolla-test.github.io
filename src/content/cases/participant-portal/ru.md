@@ -1,7 +1,7 @@
 ---
 order: 2
 group: "fic"
-cover: "img/03-анкета-возвращена.jpg"
+cover: "img/00-обложка.jpg"
 stops: [0, 4]
 live: ["form"]
 meta: "2026 · четыре итерации"
