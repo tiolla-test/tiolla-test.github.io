@@ -125,4 +125,34 @@ export function mangoMini(lang) {
     + '<p class="mm-cap"></p></div>';
 }
 
+/* Kavkaz Express: the light-duty system around the order exchange, next to the main TMS */
+export function kavkazDiagram(lang) {
+  const T = DATA.kavkaz[lang];
+  const uid = `d${++svgN}`;
+  const box = (x, y, w, i, [title, sub, sub2], plain = false) => `<g class="dn${plain ? ' dn-plain' : ''}"><rect x="${x}" y="${y}" width="${w}" height="82" rx="4"/>`
+    + (i ? `<text x="${x + 14}" y="${y + 22}" class="d-num">0${i}</text>` : '')
+    + `<text x="${x + 14}" y="${y + (sub2 ? 40 : 48)}" class="d-label">${title}</text><text x="${x + 14}" y="${y + (sub2 ? 58 : 67)}" class="d-meta">${sub}</text>`
+    + (sub2 ? `<text x="${x + 14}" y="${y + 73}" class="d-meta">${sub2}</text>` : '') + '</g>';
+  const N = T.nodes;
+  const line = (x1, y1, x2, y2) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" class="d-line" marker-end="url(#${uid}a)"/>`;
+  return `<svg viewBox="0 0 950 360" role="img" aria-labelledby="${uid}t ${uid}d" class="draw">
+<title id="${uid}t">${T.title}</title><desc id="${uid}d">${T.desc}</desc>
+<defs><marker id="${uid}a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="d-head"/></marker></defs>
+${box(20, 130, 190, 0, T.tms, true)}
+<g class="dn dn-base"><rect x="240" y="20" width="690" height="320" rx="4"/></g>
+<text x="262" y="50" class="d-label">${T.system}</text><text x="914" y="50" text-anchor="end" class="d-tag">${T.this}</text>
+${box(265, 84, 190, 1, N[0])}${box(495, 84, 190, 2, N[1])}${box(725, 84, 185, 3, N[2])}
+${box(495, 222, 190, 4, N[3])}${box(265, 222, 190, 5, N[4])}${box(725, 222, 185, 0, N[5])}
+${line(457, 125, 491, 125)}${line(687, 125, 721, 125)}${line(590, 168, 590, 218)}
+<line x1="212" y1="171" x2="238" y2="171" class="d-line"/>
+<text x="604" y="198" class="d-meta">${T.tab}</text>
+</svg>`;
+}
+
+export function kavkazList(lang) {
+  const T = DATA.kavkaz[lang];
+  const items = T.nodes.map(([title, sub, sub2], i) => `<li class="sm-in"><span class="sm-k">${i < 5 ? `0${i + 1} · ` : ''}${T.this}</span><b>${title}</b><span>${sub}${sub2 ? ` ${sub2}` : ''}</span></li>`);
+  return `<div class="sm"><ul class="sm-list"><li class="sm-plain"><b>${T.tms[0]}</b><span>${T.tms[1]}</span></li>${items.join('')}</ul></div>`;
+}
+
 export const PATH = DATA.path;

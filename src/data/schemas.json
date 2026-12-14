@@ -289,5 +289,83 @@
         "05 Stages"
       ]
     }
+  },
+  "kavkaz": {
+    "ru": {
+      "tms": [
+        "Основная TMS",
+        "большегрузы, тот же вид"
+      ],
+      "system": "Система для малотоннажного транспорта",
+      "this": "этот кейс",
+      "nodes": [
+        [
+          "Load Board",
+          "биржа заказов"
+        ],
+        [
+          "Водители",
+          "подходящие, на карте"
+        ],
+        [
+          "Карточка водителя",
+          "водитель, машина, прицеп"
+        ],
+        [
+          "Description",
+          "полное описание груза"
+        ],
+        [
+          "Driver Board",
+          "водители и доставки"
+        ],
+        [
+          "Реестры",
+          "Customers, Users,",
+          "Carriers, Loads"
+        ]
+      ],
+      "tab": "вкладка",
+      "title": "Экраны системы для малотоннажного транспорта",
+      "desc": "Система для малотоннажного транспорта повторяет вид основной TMS для большегрузов. С биржи заказов по клику на груз открывается панель подходящих водителей, из неё карточка водителя на карте, рядом вкладка с описанием груза. Отдельно Driver Board и реестры."
+    },
+    "en": {
+      "tms": [
+        "Main TMS",
+        "heavy trucks, same look"
+      ],
+      "system": "Light-duty transport system",
+      "this": "this case",
+      "nodes": [
+        [
+          "Load Board",
+          "order exchange"
+        ],
+        [
+          "Drivers",
+          "matching, on the map"
+        ],
+        [
+          "Driver card",
+          "driver, truck, trailer"
+        ],
+        [
+          "Description",
+          "full load details"
+        ],
+        [
+          "Driver Board",
+          "drivers and deliveries"
+        ],
+        [
+          "Registers",
+          "Customers, Users,",
+          "Carriers, Loads"
+        ]
+      ],
+      "tab": "tab",
+      "title": "Screens of the light-duty transport system",
+      "desc": "The light-duty transport system follows the look of the main TMS for heavy trucks. A click on a load in the order exchange opens a panel of matching drivers, then the driver card on the map, with a tab for load details next to it. Driver Board and the registers are separate."
+    }
   }
 }

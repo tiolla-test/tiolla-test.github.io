@@ -1,7 +1,7 @@
 import { getCollection } from 'astro:content';
 import { getImage } from 'astro:assets';
 import { parseCase, renderBlocks, briefHtml, inline, BRIEF, LESSONS, esc } from './markdown.js';
-import { ficDiagram, ficList, mangoMap, qmSchema } from './schemas.js';
+import { ficDiagram, ficList, mangoMap, qmSchema, kavkazDiagram, kavkazList } from './schemas.js';
 import { caseUrl } from './i18n.js';
 import groups from '../data/groups.json';
 
@@ -104,6 +104,9 @@ export async function renderCase(c, lang) {
     schema: () => {
       if (data.schema === 'fic') {
         return `<figure class="schema rv"><div class="schema-in">${ficDiagram(contentLang, data.here || [])}</div>${ficList(contentLang, data.here || [])}<figcaption>${data.schemaCaption}</figcaption></figure>`;
+      }
+      if (data.schema === 'kavkaz') {
+        return `<figure class="schema rv"><div class="schema-in">${kavkazDiagram(contentLang)}</div>${kavkazList(contentLang)}<figcaption>${data.schemaCaption || ''}</figcaption></figure>`;
       }
       if (data.schema === 'qm') return qmSchema(contentLang, data.tag);
       if (data.schema === 'mango') return mangoMap(contentLang, data.marks || [], data.tag);

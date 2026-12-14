@@ -12,7 +12,7 @@ const cases = defineCollection({
     share: z.string().optional(), // картинка превью ссылки; без неё берётся cover
     stops: z.array(z.number()).optional(),
     live: z.array(z.enum(['rack', 'form', 'ai'])).optional(),
-    schema: z.enum(['fic', 'mango', 'qm']).optional(),
+    schema: z.enum(['fic', 'mango', 'qm', 'kavkaz']).optional(),
     here: z.array(z.number()).optional(),
     marks: z.array(z.string()).optional(),
     meta: z.string().optional(),

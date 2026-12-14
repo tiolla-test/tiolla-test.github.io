@@ -39,6 +39,7 @@ export const UI = {
 export const GROUPS = {
   fic: { ru: 'ФИЦ Биомед', en: 'FIC Biomed' },
   mango: { ru: 'MANGO OFFICE', en: 'MANGO OFFICE' },
+  kavkaz: { ru: 'Kavkaz Express', en: 'Kavkaz Express' },
 };
 
 export const LIVE_TAB = { rack: { ru: 'Штатив', en: 'Rack' }, form: { ru: 'Анкета', en: 'Questionnaire' }, ai: { ru: 'AI-робот', en: 'AI robot' } };

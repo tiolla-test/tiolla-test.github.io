@@ -13,7 +13,7 @@ const next = cases[(i + 1) % cases.length];
 const d = await renderCase(c, lang);
 const u = UI[lang];
 const local = c.local(d.lang);
-const kicker = c.group === 'mango' ? `${GROUPS.mango[lang]} · ${esc(local.kicker)}` : `${GROUPS.fic[lang]} · ${esc(local.meta)}`;
+const kicker = c.group === 'mango' ? `${GROUPS.mango[lang]} · ${esc(local.kicker)}` : `${(GROUPS[c.group] || GROUPS.fic)[lang]} · ${esc(local.meta)}`;
 const cover = c.cover && !c.live?.length ? imgTag(c.images[c.cover], d.title, { zoom: false, eager: true }) : '';
 const pad = (n) => String(n).padStart(2, '0');
 /* page description for search and link previews: the case lede as plain text, cut at a word */

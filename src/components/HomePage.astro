@@ -95,7 +95,7 @@ const contactHref = (h) => (/^(mailto:|https?:)/.test(h) ? h : assetUrl(h));
       <div class="group" id={g.id}>
         <div class="group-head">
           <div class="rv">
-            <p class="mono group-k">{pad(gi + 1)} · {g.label[lang]} · {g.years}</p>
+            <p class="mono group-k">{pad(gi + 1)} · {g.label[lang]}{g.years && ` · ${g.years}`}</p>
             <h3 class="group-t">{g.title[lang]}</h3>
             <p class="group-p">{g.text[lang]}</p>
           </div>
@@ -121,6 +121,7 @@ const contactHref = (h) => (/^(mailto:|https?:)/.test(h) ? h : assetUrl(h));
               </div>
             )}
             {g.map === 'mango' && <div class="map mango-map rv"><div class="map-l" set:html={mangoMap(lang, [], null, true)} /><Fragment set:html={mangoMini(lang)} /></div>}
+            {!g.map && list.filter((c) => c.cover).slice(0, 1).map((c) => <a class="gcover rv" href={caseUrl(lang, c.slug)} data-cursor="open" tabindex="-1" aria-hidden="true" set:html={imgTag(c.images[c.cover], '', { zoom: false })} />)}
             {g.hint && <p class="mono map-hint">{g.hint[lang]}</p>}
           </div>
           <ol class="rows">

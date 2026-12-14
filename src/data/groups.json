@@ -1,9 +1,15 @@
 [
   {
     "id": "fic",
-    "label": { "ru": "ФИЦ Биомед", "en": "FIC Biomed" },
+    "label": {
+      "ru": "ФИЦ Биомед",
+      "en": "FIC Biomed"
+    },
     "years": "2026",
-    "title": { "ru": "Медицинская информационная система", "en": "Medical information system" },
+    "title": {
+      "ru": "Медицинская информационная система",
+      "en": "Medical information system"
+    },
     "text": {
       "ru": "Кабинет участника, кабинет врача и станция аликвот биобанка. Это три рабочих места одной системы. Участник подаёт заявку и анкету, врач их проверяет, кровь с визита становится образцом, лаборант делит его на аликвоты.",
       "en": "The participant portal, the doctor portal and the biobank aliquot station are three workplaces of one system. A participant submits an application and a questionnaire, a doctor reviews them, blood from the visit becomes a sample, and a lab technician splits it into aliquots."
@@ -16,9 +22,15 @@
   },
   {
     "id": "mango",
-    "label": { "ru": "MANGO OFFICE", "en": "MANGO OFFICE" },
+    "label": {
+      "ru": "MANGO OFFICE",
+      "en": "MANGO OFFICE"
+    },
     "years": "2023–2025",
-    "title": { "ru": "Роботы и чат-боты", "en": "Robots and chatbots" },
+    "title": {
+      "ru": "Роботы и чат-боты",
+      "en": "Robots and chatbots"
+    },
     "text": {
       "ru": "«Роботы» объединяют голосового робота, чат-бота, робота-администратора, AI-робота и AI-ассистента. Скрипт для всех собирается в визуальном конструкторе: пользователь раскладывает блоки на полотне и соединяет их связями.",
       "en": "Robots brings together the voice robot, the chatbot, the robot administrator, the AI robot and the AI assistant. Scripts for all of them are built in a visual builder where the user lays out blocks on a canvas and connects them."
@@ -27,6 +39,21 @@
     "hint": {
       "ru": "Наведите на кейс, и на схеме выделится его часть продукта",
       "en": "Hover a case to see its part of the product"
+    }
+  },
+  {
+    "id": "kavkaz",
+    "label": {
+      "ru": "Kavkaz Express",
+      "en": "Kavkaz Express"
+    },
+    "title": {
+      "ru": "Малотоннажные перевозки",
+      "en": "Light-duty freight"
+    },
+    "text": {
+      "ru": "Система для малотоннажных перевозок логистической компании. В центре биржа заказов: на ней диспетчер распределяет грузы по машинам.",
+      "en": "A light-duty freight system for a logistics company. At its centre is the load board, where a dispatcher assigns loads to trucks."
     }
   }
 ]
