@@ -1,5 +1,5 @@
 ---
-order: 13
+order: 18
 group: "mango"
 schema: "qm"
 kicker: "Контроль качества · ROBOTS-724 · 2022–2023"

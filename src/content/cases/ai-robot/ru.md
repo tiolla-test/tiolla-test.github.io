@@ -1,5 +1,5 @@
 ---
-order: 10
+order: 15
 group: "mango"
 live: ["ai"]
 schema: "mango"
