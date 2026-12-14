@@ -12,7 +12,7 @@ MANGO OFFICE · robots and chatbots · 2023–2025 · overview case
 
 ---
 
-**Role.** Product designer on the Robots team. Project designer for procedures (`ROBOTS-32`) and for the builder research (`MNUX-292`), author of the AI robot setup page (`ROBOTS-5170`), the new interface of the “Robot phrase” block and the mockups for routing by business context. Requester of the `MNUX-285` and `MNUX-303` studies, author of four competitive reviews.
+**Role.** Product designer on the Robots team. Project designer for procedures (`ROBOTS-32`) and for the builder research (`MNUX-292`), author of the AI agent setup page (`ROBOTS-5170`), the new interface of the “Robot phrase” block and the mockups for routing by business context. Requester of the `MNUX-285` and `MNUX-303` studies, author of four competitive reviews.
 
 **Team.** Product managers, UX researchers, development, the support department, the implementation team.
 
@@ -30,7 +30,7 @@ MANGO OFFICE · robots and chatbots · 2023–2025 · overview case
 
 **What was there.** Robots is sold as a builder that anyone can figure out. A 2022 study showed otherwise. Robots are set up by system administrators and programmers, or by MANGO OFFICE staff for an extra fee. Of the two respondents without technical experience who tried on their own, neither succeeded.
 
-**What I did.** As the project designer, I took part in the largest builder study, `MNUX-292`. I made a new interface for the “Robot phrase” block. I requested studies to test my hypotheses about script types, templates and this interface. I made four competitive reviews and designed the AI robot setup page.
+**What I did.** As the project designer, I took part in the largest builder study, `MNUX-292`. I made a new interface for the “Robot phrase” block. I requested studies to test my hypotheses about script types, templates and this interface. I made four competitive reviews and designed the AI agent setup page.
 
 **Key finding.** Complaints of the “inconvenient” kind broke down into three different problems: work gets lost, the platform silently forbids actions, and the canvas stops working at a hundred blocks.
 
@@ -40,11 +40,11 @@ MANGO OFFICE · robots and chatbots · 2023–2025 · overview case
 
 ## Place in the product
 
-Robots brings together five MANGO OFFICE entities: the voice robot for calls, the chatbot for text channels, the robot administrator for call campaigns, and the AI robot and AI assistant inside scenarios. Scripts for all of them are built in a visual builder: the user lays out blocks on a canvas and connects them. On the platform, a robot counts as an employee: it has a profile card, an internal number, and a place in groups and reports. The product runs on top of the virtual PBX and the contact center.
+Robots brings together five MANGO OFFICE entities: the voice robot for calls, the chatbot for text channels, the robot administrator for call campaigns, and the AI agent and AI assistant inside scenarios. Scripts for all of them are built in a visual builder: the user lays out blocks on a canvas and connects them. On the platform, a robot counts as an employee: it has a profile card, an internal number, and a place in groups and reports. The product runs on top of the virtual PBX and the contact center.
 
 *Схема продукта*
 
-Details of individual tasks are described in the neighboring cases: procedures, routing, webhooks, AI assistant, AI robot, AI robot setup and analytics.
+Details of individual tasks are described in the neighboring cases: procedures, routing, webhooks, AI assistant, AI agent, AI agent setup and analytics.
 
 ---
 
@@ -95,7 +95,7 @@ Almost every interface decision in the product runs into a technical limit:
 | Scripts per robot | one at a time | the robot card holds the script assignment |
 | Traffic per robot | 1,600 minutes a month | the pricing ladder |
 | Robot administrators | three at 10,000 ₽ | a webhook cannot be attached to a robot |
-| AI robot model size | about 2 GB | a limit on the number of knowledge bases |
+| AI agent model size | about 2 GB | a limit on the number of knowledge bases |
 
 ---
 
@@ -164,15 +164,15 @@ I made four reviews myself and published them in the design department’s knowl
 - **Script templates, December 2024.** The hypotheses about script types and tutorials in templates came from here.
 - **Ordering a turnkey script, February 2025.** In our product, a banner in the script creation dialog changes color on click and nothing else happens: it is unclear which number will be called, and there is no email. Competitors put the order button in a visible place and lead to a form with a task description, so the manager comes to the call already prepared.
 
-### AI robot setup page
+### AI agent setup page
 
-When a machine learning model came to Robots, I designed its setup page: knowledge bases, categories, phrases, training, testing and the first introduction to the feature. Details are in the “AI robot setup page” case.
+When a machine learning model came to Robots, I designed its setup page: knowledge bases, categories, phrases, training, testing and the first introduction to the feature. Details are in the “AI agent setup page” case.
 
 ---
 
 ## Result
 
-Two of my hypotheses went through testing. The one about script types was confirmed, the one about tutorials in templates was not, and the research showed where to look instead of templates. The new “Robot phrase” interface lost to the old one in the survey. Procedures, routing by business context and the AI robot reached release, as the screenshots and system demos show.
+Two of my hypotheses went through testing. The one about script types was confirmed, the one about tutorials in templates was not, and the research showed where to look instead of templates. The new “Robot phrase” interface lost to the old one in the survey. Procedures, routing by business context and the AI agent reached release, as the screenshots and system demos show.
 
 The archive has no figures that would show the effect on the product. The team measures the number of clients, traffic and churn, but the link between these numbers and specific improvements is not recorded anywhere.
 

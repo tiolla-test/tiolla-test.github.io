@@ -1,12 +1,12 @@
 ---
 kicker: "ROBOTS-5170 · 2025"
 chip: "in production"
-tag: "AI robot"
+tag: "AI agent"
 ---
 
-# AI robot in the robot and chatbot builder
+# AI agent in the robot and chatbot builder
 
-The AI robot determines the meaning of a client’s phrase with a machine learning model. Before it, the robot compared phrases with keyword dictionaries and made mistakes on live clients even with an exact match. The case is about how the model works, which interface requirements follow from that, and how the release differs from the brief.
+The AI agent determines the meaning of a client’s phrase with a machine learning model. Before it, the robot compared phrases with keyword dictionaries and made mistakes on live clients even with an exact match. The case is about how the model works, which interface requirements follow from that, and how the release differs from the brief.
 
 MANGO OFFICE · robots and chatbots · 2025 · task `ROBOTS-5170`
 
@@ -20,7 +20,7 @@ MANGO OFFICE · robots and chatbots · 2025 · task `ROBOTS-5170`
 
 **Scale.** The design brief has three knowledge bases, 30 categories per base and 30 phrases per category. One model takes about 2 GB of memory.
 
-**Status.** In production. In the interface the feature is called “AI robot”, and since October 2025 it works in chatbots.
+**Status.** In production. In the interface the feature is called “AI agent”, and since October 2025 it works in chatbots. After the closed beta it was opened to all clients.
 
 **Sources.** Two meetings with the engine developer, 31 and 27 minutes long, five recordings of the product review from June 2025, the system demo of 10 October 2025. Remarks in the case are edited: filler words and repetitions are removed, the meaning is kept, and they are not verbatim.
 
@@ -34,13 +34,13 @@ MANGO OFFICE · robots and chatbots · 2025 · task `ROBOTS-5170`
 
 **Key decision.** The limits were cut compared to the June review: categories per base went from 100 to 30. At the review this was discussed as a question of load and convenience, and the engine developer later explained the technical reason: the more similar categories there are, the more often the model makes mistakes.
 
-**Result.** The feature is in production and is called “AI robot”. The decisions from the June review reached the release almost unchanged. The statistics show which phrase and category the model found and with what match percentage. The closed beta took in 60 clients against a target of 100.
+**Result.** The feature is in production and is called “AI agent”. The decisions from the June review reached the release almost unchanged. The statistics show which phrase and category the model found and with what match percentage. The closed beta took in 60 clients against a target of 100.
 
 ---
 
 ## Place in the product
 
-Robots brings together five MANGO OFFICE entities: the voice robot, the chatbot, the robot administrator, the AI robot and the AI assistant. Scripts for all of them are built in a visual builder, without programming. The AI robot works inside the voice robot and the chatbot: it determines which category a client’s answer belongs to and leads the dialogue down the right branch.
+Robots brings together five MANGO OFFICE entities: the voice robot, the chatbot, the robot administrator, the AI agent and the AI assistant. Scripts for all of them are built in a visual builder, without programming. The AI agent works inside the voice robot and the chatbot: it determines which category a client’s answer belongs to and leads the dialogue down the right branch.
 
 *Схема продукта*
 
@@ -111,7 +111,7 @@ The cut is technically justified. It has a consequence for the interface: with t
 
 ## Result
 
-At the system demo on 10 October 2025 the feature was already called “AI robot”, and the abbreviation NLU remained an internal name. There was one goal for the quarter: add the AI robot to chatbots.
+At the system demo on 10 October 2025 the feature was already called “AI agent”, and the abbreviation NLU remained an internal name. There was one goal for the quarter: add the AI agent to chatbots.
 
 The decisions from the June review reached the release almost unchanged.
 
@@ -119,8 +119,8 @@ The decisions from the June review reached the release almost unchanged.
 |---|---|
 | A choice when processing an answer: reference list or model | Done in the “Chatbot phrase” block, on the “Answer processing” tab |
 | A form like in the voice robot | The form repeats the voice robot |
-| First the knowledge base, then the categories | You can choose an AI robot and its categories, or all at once |
-| A branch for each category and a common branch | If the selected category is found, the dialogue follows its branch; if another category of the AI robot is found, it follows the common one |
+| First the knowledge base, then the categories | You can choose an AI agent and its categories, or all at once |
+| A branch for each category and a common branch | If the selected category is found, the dialogue follows its branch; if another category of the AI agent is found, it follows the common one |
 | A window for testing | The chatbot got more: a separate test page with a chat |
 
 The statistics started working, although in June there were doubts the data could be obtained. They show the sent text, the matching phrase and category, the chosen branch and the match percentage. At the demo, one example gave 92 percent, and transfer to a specialist about 65. A defect was also admitted there: one of the categories worked incorrectly.

@@ -42,7 +42,7 @@ export const GROUPS = {
   kavkaz: { ru: 'Kavkaz Express', en: 'Kavkaz Express' },
 };
 
-export const LIVE_TAB = { rack: { ru: 'Штатив', en: 'Rack' }, form: { ru: 'Анкета', en: 'Questionnaire' }, ai: { ru: 'AI-робот', en: 'AI robot' } };
+export const LIVE_TAB = { rack: { ru: 'Штатив', en: 'Rack' }, form: { ru: 'Анкета', en: 'Questionnaire' }, ai: { ru: 'AI-агент', en: 'AI agent' } };
 
 export const DEMO_TXT = {
   rack: {

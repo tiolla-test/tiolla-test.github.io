@@ -1,6 +1,6 @@
 ---
-kicker: "Chatbots · beta"
-chip: "beta sandbox"
+kicker: "Chatbots · YandexGPT"
+chip: "in production"
 tag: "AI assistant"
 ---
 
@@ -20,7 +20,7 @@ MANGO OFFICE · chatbots · a wrapper over YandexGPT · beta sandbox
 
 **Scale.** The block is open to selected accounts through a feature flag, at the implementation team’s request.
 
-**Status.** Beta sandbox. The archive has no results of the beta.
+**Status.** In production. The block first shipped as a beta sandbox for selected accounts.
 
 **Sources.** A 2 h 57 min product review, a 59-minute feature critique, three system demos, a meeting with the engine developer. Remarks in the case are edited: filler words and repetitions are removed, the meaning is kept, and they are not verbatim.
 
@@ -34,13 +34,13 @@ MANGO OFFICE · chatbots · a wrapper over YandexGPT · beta sandbox
 
 **Key decision.** Keep a free-form field for the prompt and not provide ready-made goal templates. There were no known use cases, and any templates would have had to be invented without data.
 
-**Result.** The block shipped as a beta sandbox for selected accounts. The archive does not say which scenarios users brought or what changed after the beta.
+**Result.** The block first shipped as a beta sandbox for selected accounts and is now in production. The archive does not say which scenarios users brought or what changed after the beta.
 
 ---
 
 ## Place in the product
 
-Robots brings together five MANGO OFFICE entities: the voice robot, the chatbot, the robot administrator, the AI robot and the AI assistant. Scripts for all of them are built in a visual builder, without programming. The AI assistant works inside the chatbot, as one of the blocks of a scenario.
+Robots brings together five MANGO OFFICE entities: the voice robot, the chatbot, the robot administrator, the AI agent and the AI assistant. Scripts for all of them are built in a visual builder, without programming. The AI assistant works inside the chatbot, as one of the blocks of a scenario.
 
 *Схема продукта*
 
@@ -163,7 +163,7 @@ The monetization model, the price and passing token usage from the platform side
 
 ## Takeaways
 
-**A name that only someone who knows how the feature works can understand will have to be changed.** Temperature became creativity, NLU became the AI robot, and JSON was removed from the interface. Three cases in one product.
+**A name that only someone who knows how the feature works can understand will have to be changed.** Temperature became creativity, NLU became the AI agent, and JSON was removed from the interface. Three cases in one product.
 
 **A condition without which the block does not work has to be shown on the screen.** If the assistant will not stop without stop words in the prompt, this is written under the field.
 

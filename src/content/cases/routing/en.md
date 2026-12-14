@@ -40,7 +40,7 @@ MANGO OFFICE · voice robots · 2024–2025
 
 ## Place in the product
 
-Robots brings together five MANGO OFFICE entities: the voice robot, the chatbot, the robot administrator, the AI robot and the AI assistant. Scripts for all of them are built in a visual builder, without programming. Besides the main scenario, a voice robot has a background one: an independent branch that fires if the client interrupts the robot with a key phrase. All blocks and variables are available in the background scenario.
+Robots brings together five MANGO OFFICE entities: the voice robot, the chatbot, the robot administrator, the AI agent and the AI assistant. Scripts for all of them are built in a visual builder, without programming. Besides the main scenario, a voice robot has a background one: an independent branch that fires if the client interrupts the robot with a key phrase. All blocks and variables are available in the background scenario.
 
 *Схема продукта*
 

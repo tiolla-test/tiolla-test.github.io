@@ -63,7 +63,7 @@ const contactHref = (h) => (/^(mailto:|https?:)/.test(h) ? h : assetUrl(h));
       <div class="reel-bar">
         <span class="reel-dots" aria-hidden="true"><i></i><i></i><i></i></span>
         <div class="reel-tabs">
-          {[['Штатив', 'Rack'], ['Анкета', 'Questionnaire'], ['AI-робот', 'AI robot']].map(([ru, en], i) =>
+          {[['Штатив', 'Rack'], ['Анкета', 'Questionnaire'], ['AI-агент', 'AI agent']].map(([ru, en], i) =>
             <button type="button" data-sc={i} aria-pressed={i === 0 ? 'true' : 'false'}>{t(ru, en)}</button>)}
         </div>
         <button type="button" class="reel-pause" hidden></button>

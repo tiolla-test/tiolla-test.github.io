@@ -1,6 +1,6 @@
 ---
 kicker: "Robot administrator"
-chip: "decisions made"
+chip: "in production"
 tag: "webhooks"
 ---
 
@@ -20,7 +20,7 @@ MANGO OFFICE · robot administrator · receiving incoming webhooks
 
 **Scale.** A robot administrator costs 10,000 ₽, and an account can have three of them. The main external systems in scenarios are Bitrix and AmoCRM.
 
-**Status.** Decisions were made at the meetings. The recordings do not show which of them made it into the release.
+**Status.** In production.
 
 **Sources.** Transcripts of four meetings. Remarks in the case are edited: filler words and repetitions are removed, the meaning is kept, and they are not verbatim.
 
@@ -40,7 +40,7 @@ MANGO OFFICE · robot administrator · receiving incoming webhooks
 
 ## Place in the product
 
-Robots brings together five MANGO OFFICE entities: the voice robot, the chatbot, the robot administrator, the AI robot and the AI assistant. Scripts for all of them are built in a visual builder, without programming. In this family, the robot administrator works without dialogue: it takes data from the CRM, prepares call campaigns and monitors them. Webhooks are needed specifically for it.
+Robots brings together five MANGO OFFICE entities: the voice robot, the chatbot, the robot administrator, the AI agent and the AI assistant. Scripts for all of them are built in a visual builder, without programming. In this family, the robot administrator works without dialogue: it takes data from the CRM, prepares call campaigns and monitors them. Webhooks are needed specifically for it.
 
 *Схема продукта*
 

@@ -1,5 +1,5 @@
 ---
 kicker: "ROBOTS-4428 · voice robots"
-chip: "designed"
+chip: "in production"
 tag: "script debugging"
 ---

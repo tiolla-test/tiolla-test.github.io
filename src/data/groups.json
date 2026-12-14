@@ -32,8 +32,8 @@
       "en": "Robots and chatbots"
     },
     "text": {
-      "ru": "«Роботы» объединяют голосового робота, чат-бота, робота-администратора, AI-робота и AI-ассистента. Скрипт для всех собирается в визуальном конструкторе: пользователь раскладывает блоки на полотне и соединяет их связями.",
-      "en": "Robots brings together the voice robot, the chatbot, the robot administrator, the AI robot and the AI assistant. Scripts for all of them are built in a visual builder where the user lays out blocks on a canvas and connects them."
+      "ru": "«Роботы» объединяют голосового робота, чат-бота, робота-администратора, AI-агента и AI-ассистента. Скрипт для всех собирается в визуальном конструкторе: пользователь раскладывает блоки на полотне и соединяет их связями.",
+      "en": "Robots brings together the voice robot, the chatbot, the robot administrator, the AI agent and the AI assistant. Scripts for all of them are built in a visual builder where the user lays out blocks on a canvas and connects them."
     },
     "map": "mango",
     "hint": {

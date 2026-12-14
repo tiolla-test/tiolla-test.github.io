@@ -134,11 +134,11 @@
         "w": 290,
         "h": 70,
         "ru": [
-          "AI-робот",
+          "AI-агент",
           "определяет смысл ответа моделью"
         ],
         "en": [
-          "AI robot",
+          "AI agent",
           "understands answers with a model"
         ]
       },
@@ -160,14 +160,14 @@
     "ru": {
       "this": "этот кейс",
       "platform": "Платформа MANGO OFFICE: виртуальная АТС, контакт-центр, речевая аналитика",
-      "label": "Продукт «Роботы»: конструктор, голосовой робот, чат-бот, робот-администратор, AI-робот и AI-ассистент.",
-      "cap": "Продукт «Роботы» MANGO OFFICE. Выделена часть продукта, о которой этот кейс. AI-робот работает в голосовом роботе и чат-боте, AI-ассистент только в чат-боте."
+      "label": "Продукт «Роботы»: конструктор, голосовой робот, чат-бот, робот-администратор, AI-агент и AI-ассистент.",
+      "cap": "Продукт «Роботы» MANGO OFFICE. Выделена часть продукта, о которой этот кейс. AI-агент работает в голосовом роботе и чат-боте, AI-ассистент только в чат-боте."
     },
     "en": {
       "this": "this case",
       "platform": "MANGO OFFICE platform: virtual PBX, contact center, speech analytics",
-      "label": "The Robots product: script builder, voice robot, chatbot, robot administrator, AI robot and AI assistant.",
-      "cap": "The Robots product at MANGO OFFICE. The highlighted part is the one this case is about. The AI robot works in the voice robot and the chatbot, the AI assistant only in the chatbot."
+      "label": "The Robots product: script builder, voice robot, chatbot, robot administrator, AI agent and AI assistant.",
+      "cap": "The Robots product at MANGO OFFICE. The highlighted part is the one this case is about. The AI agent works in the voice robot and the chatbot, the AI assistant only in the chatbot."
     }
   },
   "qm": {

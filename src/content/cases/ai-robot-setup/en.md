@@ -1,10 +1,10 @@
 ---
 kicker: "ROBOTS-5170 · 2025"
-chip: "closed beta"
-tag: "AI robot setup"
+chip: "in production"
+tag: "AI agent setup"
 ---
 
-# AI robot setup page
+# AI agent setup page
 
 A model that determines the meaning of a client’s phrase was being built into the Robots builder. Before, the robot searched a reply for a word from a dictionary. I designed the model’s setup page: knowledge bases, categories, phrases, training, testing and the first introduction to the feature. The case is about the decisions the team made at reviews before the mockups, and which of them reached the release.
 
@@ -20,7 +20,7 @@ MANGO OFFICE · robots and chatbots · 2025 · task `ROBOTS-5170`, epic `ROBOTS-
 
 **Scale.** Limits from the brief: three knowledge bases, 30 categories per base, 30 phrases per category, 100 characters per phrase.
 
-**Status.** The feature shipped under the name “AI robot”. The closed beta started on 8 September 2025 and took in 60 clients against a target of 100.
+**Status.** In production under the name “AI agent”. The closed beta started on 8 September 2025 and took in 60 clients against a target of 100, then the feature was opened to all clients.
 
 **Sources.** Task `ROBOTS-5170` in JIRA, five recordings of the product review from 19–20 June 2025 (about 8 hours), the “Intelligent robots with NLU” page in Confluence, the system demo of 10 October 2025. Remarks from the reviews come from automatic transcripts and are paraphrased.
 
@@ -40,11 +40,11 @@ MANGO OFFICE · robots and chatbots · 2025 · task `ROBOTS-5170`, epic `ROBOTS-
 
 ## Place in the product
 
-Robots brings together five MANGO OFFICE entities: the voice robot, the chatbot, the robot administrator, the AI robot and the AI assistant. Scripts for all of them are built in a visual builder, without programming. The AI robot works inside the voice robot and the chatbot: it determines which category a client’s answer belongs to and leads the dialogue down the right branch.
+Robots brings together five MANGO OFFICE entities: the voice robot, the chatbot, the robot administrator, the AI agent and the AI assistant. Scripts for all of them are built in a visual builder, without programming. The AI agent works inside the voice robot and the chatbot: it determines which category a client’s answer belongs to and leads the dialogue down the right branch.
 
 *Схема продукта*
 
-How the model itself works and which technical arguments stand behind its limits is described in the “AI robot in the robot and chatbot builder” case. This case is about the setup interface.
+How the model itself works and which technical arguments stand behind its limits is described in the “AI agent in the robot and chatbot builder” case. This case is about the setup interface.
 
 ---
 
@@ -184,14 +184,14 @@ Less than a month passed from creating the task to the mockup: the task was crea
 
 > “I accept the design on the condition that a ‘Beta’ badge or a note is added saying that this functionality is available in beta mode and may not work correctly. This is important for us and for users.”
 
-**Release.** At the system demo on 10 October 2025 the feature was already called “AI robot”, and the abbreviation NLU remained internal. The decisions from the reviews reached the release almost unchanged:
+**Release.** At the system demo on 10 October 2025 the feature was already called “AI agent”, and the abbreviation NLU remained internal. The decisions from the reviews reached the release almost unchanged:
 
 - the “dictionary or model” choice is made in the “Chatbot phrase” block, on the “Answer processing” tab;
-- first you choose an AI robot, then its categories or all of them at once;
-- if the selected category is found, the dialogue follows its branch; if another category of the AI robot is found, it follows the common branch;
+- first you choose an AI agent, then its categories or all of them at once;
+- if the selected category is found, the dialogue follows its branch; if another category of the AI agent is found, it follows the common branch;
 - for the chatbot, more than a test window was made: a separate test page with a chat.
 
-**Closed beta.** According to the product manager’s plan, the beta ran from 8 September (3 September was planned at first) to early December 2025, and the feature is tentatively to open to all clients in February 2026. Clients were invited with banners in two personal accounts, and only those with the contact center and robots connected. The beta took in 60 clients against a target of 100. Participants include Ozon Bank, the Renaissance clinic, a chain of fitness centers and a recruiting agency.
+**Closed beta.** According to the product manager’s plan, the beta ran from 8 September (3 September was planned at first) to early December 2025, and then the feature was opened to all clients. Clients were invited with banners in two personal accounts, and only those with the contact center and robots connected. The beta took in 60 clients against a target of 100. Participants include Ozon Bank, the Renaissance clinic, a chain of fitness centers and a recruiting agency.
 
 ---
 

@@ -40,7 +40,7 @@ MANGO OFFICE · voice robots · 2023 · task `ROBOTS-32`
 
 ## Place in the product
 
-Robots brings together five MANGO OFFICE entities: the voice robot, the chatbot, the robot administrator, the AI robot and the AI assistant. Scripts for all of them are built in a visual builder, without programming. Procedures appeared in the voice robot builder. The brief says directly that chatbots will hit the same ceiling once they are added to the platform.
+Robots brings together five MANGO OFFICE entities: the voice robot, the chatbot, the robot administrator, the AI agent and the AI assistant. Scripts for all of them are built in a visual builder, without programming. Procedures appeared in the voice robot builder. The brief says directly that chatbots will hit the same ceiling once they are added to the platform.
 
 *Схема продукта*
 ---
